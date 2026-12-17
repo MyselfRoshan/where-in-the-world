@@ -27,7 +27,8 @@ h6 {
 
 /* Allow percentage-based heights in the application */
 html,
-body {
+body,
+#root {
   height: 100%;
 }
 

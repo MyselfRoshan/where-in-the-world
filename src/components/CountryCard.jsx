@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import { flagUrl } from "../data/flags";
 import { toCountryDetails } from "../data/format";
