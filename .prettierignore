@@ -1,0 +1,2 @@
+# Dataset file is kept byte-identical to the upstream mledoze/countries repo
+src/data/countries.json

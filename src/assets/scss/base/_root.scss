@@ -1,6 +1,6 @@
-@use '../abstracts/variables' as *;
+@use "../abstracts/variables" as *;
 
-.Light{
+.Light {
   // Colors
   @each $mode, $colors in $theme {
     @if $mode == light {
@@ -37,6 +37,8 @@
   }
 }
 
-*{
-  transition: background 500ms ease 0s,color 1500ms ease 0s;
+* {
+  transition:
+    background 500ms ease 0s,
+    color 1500ms ease 0s;
 }

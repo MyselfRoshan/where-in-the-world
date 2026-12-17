@@ -53,7 +53,7 @@ Users should be able to:
 - Mobile-first workflow
 - [React](https://reactjs.org/) - JS library
 - [SCSS](https://sass-lang.com/) - For styles
-- [Vite](https://vitejs.dev/) - For development environment
+- [Vite+](https://viteplus.dev/) - Vite, Vitest, Oxlint, Oxfmt and more in one toolchain
 
 ### What I learned
 
@@ -61,15 +61,15 @@ I learned to fetch data using `useeffect` hook while calling asynchronous functi
 
 ```jsx
 useEffect(() => {
-  const baseUrl = 'https://restcountries.com/';
-  const version = 'v3.1';
+  const baseUrl = "https://restcountries.com/";
+  const version = "v3.1";
   const getData = async function getCountriesInfo() {
     const response = await fetch(`${baseUrl}${version}/${searchType}`);
     // If response.ok is true status='OK' and retrive response.json() and set it to countriesinfo
     if (response.ok) {
       setStatus(response.statusText);
       const data = await response.json();
-      if (searchType.includes('alpha?codes=')) {
+      if (searchType.includes("alpha?codes=")) {
         setBorderingCountries(data);
       } else {
         SetCountriesInfo(data);

@@ -1,12 +1,12 @@
 // Base
-@use './base/root';
-@use './base/reset';
+@use "./base/root";
+@use "./base/reset";
 
 // Utilities
-@use './utilities/container';
+@use "./utilities/container";
 
 // Components
-@use './components/navbar';
-@use './components/search-filter';
-@use './components/country-card';
-@use './components/country-details';
+@use "./components/navbar";
+@use "./components/search-filter";
+@use "./components/country-card";
+@use "./components/country-details";

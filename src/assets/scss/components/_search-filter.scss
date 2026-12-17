@@ -1,4 +1,4 @@
-@use '../abstracts/variables' as *;
+@use "../abstracts/variables" as *;
 
 .stat {
   font-size: 2rem;
@@ -56,7 +56,9 @@
     opacity: 1;
     height: fit-content;
     translate: 0% 0%;
-    transition: translate 500ms ease-in-out, opacity 700ms ease-in-out;
+    transition:
+      translate 500ms ease-in-out,
+      opacity 700ms ease-in-out;
   }
 
   & > * {
@@ -72,15 +74,16 @@
   }
 
   &-btn {
-    @media (width< 36rem) {
-      --width: 100%;
-      --filter-display: block;
-      padding: 0.75rem;
-    }
     cursor: pointer;
     align-items: center;
     justify-content: space-between;
     padding: 0.75rem 1.85rem 0.75rem 1rem;
+
+    @media (width < 36rem) {
+      --width: 100%;
+      --filter-display: block;
+      padding: 0.75rem;
+    }
 
     &:hover {
       scale: 1.1;
@@ -91,7 +94,7 @@
       display: var(--filter-display, none);
     }
     & > span:is(:not([class]), :last-of-type) {
-      @media (width< 36rem) {
+      @media (width < 36rem) {
         display: none;
       }
     }
@@ -108,9 +111,11 @@
     bottom: -13.7rem;
     opacity: 0;
     translate: 0% -300%;
-    transition: translate 500ms ease-in-out, opacity 300ms ease-in-out 0s;
+    transition:
+      translate 500ms ease-in-out,
+      opacity 300ms ease-in-out 0s;
 
-    @media (width< 36rem) {
+    @media (width < 36rem) {
       right: 0;
     }
   }
