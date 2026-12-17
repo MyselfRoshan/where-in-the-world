@@ -26,14 +26,20 @@ header {
     }
   }
 
-  .theme-toggler {
+  .theme-toggle {
+    text-transform: capitalize;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
     justify-content: center;
-    border: none;
-    background: transparent;
+    gap: 0.5rem;
     color: hsl(var(--primary-clr-500));
+    background: transparent;
+    border: none;
+    text-wrap: nowrap;
+
+    &:hover {
+      cursor: pointer;
+    }
 
     & > span:not([class]) {
       @media (width < 36rem) {

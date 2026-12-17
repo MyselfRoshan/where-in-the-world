@@ -1,17 +1,10 @@
-import React, { useContext, useEffect, useState } from "react";
+import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { searchTypeContext } from "../App";
 
-function Navbar({ theme, setTheme }) {
+function Navbar({ theme, toggleTheme }) {
   const setSearchType = useContext(searchTypeContext);
-  console.log(theme, setTheme);
-  function themeToggler() {
-    if (theme.name === "Light") {
-      setTheme({ name: "Dark", icon: "dark_mode" });
-    } else {
-      setTheme({ name: "Light", icon: "light_mode" });
-    }
-  }
+
   return (
     <header>
       <div className="grid-container">
@@ -20,9 +13,9 @@ function Navbar({ theme, setTheme }) {
             Where in the world?
           </Link>
 
-          <button className={`theme-toggler`} onClick={themeToggler}>
-            <span className="material-icons">{theme.icon}</span>
-            <span>{theme.name} Mode</span>
+          <button className={`theme-toggle`} onClick={toggleTheme}>
+            <span className="material-icons">{theme}_mode</span>
+            <span>{`${theme} Mode`}</span>
           </button>
         </nav>
       </div>

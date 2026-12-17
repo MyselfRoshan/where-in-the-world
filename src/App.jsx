@@ -1,4 +1,5 @@
-import React, { createContext, useEffect, useState } from "react";
+import { createContext, useEffect, useState } from "react";
+import { useThemeToggle } from "./hooks/useThemeToggle";
 import Navbar from "./components/Navbar";
 import SearchFilter from "./components/SearchFilter";
 import CountryCard from "./components/CountryCard";
@@ -62,23 +63,15 @@ function App() {
   const Countries = countriesInfo.map((countryInfo, index) => {
     return <CountryCard key={index} {...countryInfo} />;
   });
-  // Theme Setup
-  // Note: ()=> lazily initialize the state.
-  const [theme, setTheme] = useState(
-    () =>
-      JSON.parse(localStorage.getItem("theme")) || {
-        name: "Light",
-        icon: "light_mode",
-      },
-  );
-  useEffect(() => {
-    localStorage.setItem("theme", JSON.stringify(theme));
-  }, [theme]);
+
+  const { theme, toggleTheme } = useThemeToggle();
+
   return (
     <>
       <searchTypeContext.Provider value={setSearchType}>
-        <div className={`container ${theme.name}`}>
-          <Navbar theme={theme} setTheme={setTheme} />
+        {/* <div className={`container ${theme}`}> */}
+        <div className={`container`}>
+          <Navbar theme={theme} toggleTheme={toggleTheme} />
           <main className="grid-container">
             <Routes>
               <Route

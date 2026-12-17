@@ -1,4 +1,4 @@
-import React, { useContext, useEffect } from "react";
+import { useContext, useEffect } from "react";
 import Language from "./Language";
 import BorderingCountry from "./BorderingCountry";
 import { useLocation, useNavigate } from "react-router-dom";
