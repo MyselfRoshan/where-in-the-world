@@ -1,24 +1,24 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 function SearchFilter({ setSearchType }) {
   const [regionFilter, setRegionFilter] = useState({
-    icon: 'expand_more',
-    itemsStatus: '',
+    icon: "expand_more",
+    itemsStatus: "",
   });
   function searchFilter(name) {
-    name === '' ? setSearchType('all') : setSearchType(`name/${name}`);
+    name === "" ? setSearchType("all") : setSearchType(`name/${name}`);
   }
 
   function regionSearch(region) {
-    if (region === 'All Region') region = 'all';
-    region === 'all' ? setSearchType('all') : setSearchType(`region/${region}`);
+    if (region === "All Region") region = "all";
+    region === "all" ? setSearchType("all") : setSearchType(`region/${region}`);
   }
 
   function toggleFilterItems() {
-    if (regionFilter.itemsStatus === '') {
-      setRegionFilter({ icon: 'expand_less', itemsStatus: 'active' });
+    if (regionFilter.itemsStatus === "") {
+      setRegionFilter({ icon: "expand_less", itemsStatus: "active" });
     } else {
-      setRegionFilter({ icon: 'expand_more', itemsStatus: '' });
+      setRegionFilter({ icon: "expand_more", itemsStatus: "" });
     }
   }
 
@@ -45,8 +45,8 @@ function SearchFilter({ setSearchType }) {
           className={`filter-items ${regionFilter.itemsStatus}`}
           onClick={(e) => (
             regionSearch(e.target.textContent),
-            (regionFilter.itemsStatus = ''),
-            (regionFilter.icon = 'expand_more')
+            (regionFilter.itemsStatus = ""),
+            (regionFilter.icon = "expand_more")
           )}
         >
           <span className="filter-item">All Region</span>

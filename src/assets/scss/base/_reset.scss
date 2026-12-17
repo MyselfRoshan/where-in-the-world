@@ -1,4 +1,4 @@
-@use './root' as *;
+@use "./root" as *;
 
 /* Box sizing rules*/
 *,
@@ -88,7 +88,7 @@ img:not([alt]) {
 }
 
 body {
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: "Nunito Sans", sans-serif;
   font-weight: var(--fw-600);
   font-size: var(--fs-400);
 }

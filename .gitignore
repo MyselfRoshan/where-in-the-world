@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated Vite+ hook dispatcher (recreated by vp config / vp hooks enable)
+.vite-hooks/_
